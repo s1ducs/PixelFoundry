@@ -1,0 +1,19 @@
+[Libraries, Temp, Build Files]
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+
+[VS Code]
+.vscode/
+
+[Unity Specific]
+*.csproj
+*.unityproj
+*.sln
+*.user
+*.pidb
+*.booproj
